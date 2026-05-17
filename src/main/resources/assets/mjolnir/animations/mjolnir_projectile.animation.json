@@ -1,0 +1,18 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.mjolnir_projectile.spin": {
+      "loop": true,
+      "animation_length": 0.6,
+      "bones": {
+        "root": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.3": [0, 180, 0],
+            "0.6": [0, 360, 0]
+          }
+        }
+      }
+    }
+  }
+}
